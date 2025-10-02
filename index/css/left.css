@@ -1,0 +1,126 @@
+@font-face {
+    font-family: "lato";
+    src: url("../fonts/Lato-Regular.woff");
+}
+@font-face {
+    font-family: "raleway";
+    src: url("../fonts/Raleway-Regular.woff");
+}
+@font-face {
+    font-family: "latobold";
+    src: url("../fonts/Lato-Bold.woff");
+}
+@font-face {
+    font-family: "latoitalic";
+    src: url("../fonts/Lato-Italic.woff");
+}
+@font-face {
+    font-family: "ralewaybold";
+    src: url("../fonts/Raleway-Bold.woff");
+}
+@font-face {
+    font-family: "ralewayitalic";
+    src: url("../fonts/Raleway-Italic.woff");
+}
+.blue{
+    color: #17abb3;
+}
+.bold{
+    font-family: "latobold";
+}
+.lato{
+    font-family: "lato";
+}
+.italic{
+    font-family: "latoitalic";
+}
+.ral{
+    font-family: "raleway";
+}
+.pleine{
+    color: #17abb3;
+}
+.vide{
+    color: #17abb3;
+}
+.etoile1{
+    position: absolute;
+    left: 600px;
+    top: 240px;
+}
+.etoile2{
+    position: absolute;
+    left: 653px;
+    top: 240px;
+}
+.etoile3{
+    position: absolute;
+    left: 600px;
+    top: 270px;
+}
+.etoile4{
+    position: absolute;
+    left: 640px;
+    top: 270px;
+}
+.etoile5{
+    position: absolute;
+    left: 600px;
+    top: 305px;
+}
+.etoile6{
+    position: absolute;
+    left: 600px;
+    top: 340px;
+}
+.mater{
+    position: absolute;
+    left: 590px;
+    top: 450px;
+}
+.debut{
+    position: absolute;
+    left: 590px;
+    top: 485px;
+}
+.cur{
+    position: absolute;
+    left: 400px;
+    top: 575px;
+}
+.cre{
+    position: absolute;
+    left: 400px;
+    top: 606px;
+}
+.log{
+    position: absolute;
+    left: 400px;
+    top: 640px;
+}
+.aut{
+    position: absolute;
+    left: 400px;
+    top: 676px;
+}
+.cult{
+    position: absolute;
+    left: 400px;
+    top: 760px;
+}
+.mus{
+    position: absolute;
+    left: 400px;
+    top: 795px;
+}
+.inf{
+    position: absolute;
+    left: 400px;
+    top: 830px;
+}
+.section2{
+    background-color: #f5f5f5;
+}
+hr{
+    width: 85%;
+}

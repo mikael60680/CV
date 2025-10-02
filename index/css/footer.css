@@ -1,0 +1,10 @@
+footer{
+    background-color: #17abb3;
+    height: 70px;
+    color: #ffffff;
+}
+.date{
+    position: absolute;
+    top: 960px;
+    left: 880px;
+}

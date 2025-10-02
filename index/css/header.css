@@ -1,0 +1,100 @@
+html{
+    background-color: #e3e3e3;
+}
+body{
+    width: 1160px;
+    margin-right: auto;
+    margin-left: auto;
+}
+header{
+    background-color: #17abb3;
+    height: 180px;
+}
+.profil{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    margin-top: 35px;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    cursor: zoom-in;
+}
+.mail{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 120px;
+    left: 840px;
+}
+h1{
+    position: absolute;
+    top: 10px;
+    left: 900px;
+    color: #ffffff;
+}
+h2{
+    position: absolute;
+    top: 50px;
+    left: 860px;
+    color: #ffffff;
+}
+.email{
+    position: absolute;
+    top: 120px;
+    left: 870px;
+    color: #ffffff;
+}
+.tel{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 150px;
+    left: 840px;
+}
+.num{
+    position: absolute;
+    top: 153px;
+    left: 870px;
+    color: #ffffff;
+}
+.add{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 115px;
+    left: 1100px;
+}
+.adresse{
+    position: absolute;
+    width: 155px;
+    top: 106px;
+    left: 1130px;
+    color: #ffffff;
+}
+.auto{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 155px;
+    left: 1100px;
+}
+.permis{
+    position: absolute;
+    top: 155px;
+    left: 1130px;
+    color: #ffffff;
+}
+.section1{
+    display: flex;
+    background-color: rgba(51, 51, 51, 0.02);
+}
+.competances{
+    width: 348px;
+    height: 720px;
+}
+.formation{
+    width: 812px;
+    height: 720px;
+}
